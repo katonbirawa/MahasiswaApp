@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MahasiswaApp</string>
+    <string name="Katon">Mahasiswa 1</string>
+    <string name="Halland">Mahasiswa 2</string>
+    <string name="Mbape">Mahasiswa 3</string>
+    <string name="Ronaldo">Mahasiswa 4</string>
+    <string name="Alexander">Mahasiswa 5</string>
+</resources>
