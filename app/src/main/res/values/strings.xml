@@ -1,8 +1,15 @@
 <resources>
     <string name="app_name">MahasiswaApp</string>
-    <string name="Katon">Mahasiswa 1</string>
-    <string name="Halland">Mahasiswa 2</string>
-    <string name="Mbape">Mahasiswa 3</string>
-    <string name="Ronaldo">Mahasiswa 4</string>
-    <string name="Alexander">Mahasiswa 5</string>
+    <string name="Katon">Mahasiswa</string>
+    <string name="Halland">Mahasiswa</string>
+    <string name="Mbape">Mahasiswa</string>
+    <string name="Ronaldo">Mahasiswa</string>
+    <string name="Alexander">Mahasiswa</string>
+    <string name="email_Katon">Mahasiswa@example.com</string>
+    <string name="email_Halland">Mahasiswa@example.com</string>
+    <string name="email_Mbape">Mahasiswa@example.com</string>
+    <string name="email_Ronaldo">Mahasiswa@example.com</string>
+    <string name="email_Alexander">Mahasiswa@example.com</string>
+    <string name="email_text">Email</string>
+
 </resources>
